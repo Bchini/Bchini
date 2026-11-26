@@ -2,6 +2,10 @@
 
 GIS technical leader with 15+ years in geospatial production and quality control. I build tools around **QGIS, Python, GDAL and open geospatial data**, plus small web apps on **Cloudflare Workers**.
 
+🟢 **Open to freelance missions and remote GIS roles.**
+
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat&logo=qgis&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![GDAL](https://img.shields.io/badge/GDAL-5CAE58?style=flat&logo=osgeo&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat&logo=cloudflare&logoColor=white)
+
 ## Live demos
 
 | Project | What it does |
