@@ -18,4 +18,5 @@ QGIS plugins for vector quality control, OpenStreetMap downloads and missing-bui
 ## Find me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/bchini/)
+- 📞 [+216 53 771 444](tel:+21653771444)
 - ☕ [Buy me a coffee](https://buymeacoffee.com/bchini)
